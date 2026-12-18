@@ -13,7 +13,7 @@ tags:
   - excalidraw
 SpocWebEntityId: 28979
 isDeleted: false
-confidential: private
+confidential: public
 aliases:
   - "{ newTitle: }":
 cssclasses:

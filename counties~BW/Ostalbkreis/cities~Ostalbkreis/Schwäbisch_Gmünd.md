@@ -44,7 +44,7 @@ tags:
 - excalidraw
 SpocWebEntityId: 34126
 isDeleted: false
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note
